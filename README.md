@@ -1,6 +1,6 @@
 <div align="center">
 
-# 你好，我是 布衣 / 杨鑫亮 👋
+# 你好，我是 布衣  👋
 
 </div>
 
@@ -8,7 +8,7 @@
 
 ## 关于我
 
-我是一名 **农业工程与信息技术方向研究生**，主要关注：
+主要关注：
 
 - 面向科研流程的本地 AI Agent
 - RAG、长期记忆、Obsidian 工作流与知识整理
@@ -129,33 +129,7 @@ AI 科研工作流
 
 ---
 
-## 我喜欢构建的系统
-
-我更关注那些能够长期使用、持续积累、方便理解和维护的系统。
-
-我喜欢的系统特征：
-
-- 本地优先
-- 结构清晰
-- 易于复现
-- Markdown 友好
-- 方便人工审查
-- 能保存上下文
-- 能服务长期科研积累
-- 不只是完成任务，也能沉淀知识
-
----
-
 ## 项目理念
-
-```text
-好的科研工具，不应该只帮人得到一个结果。
-
-它还应该帮助人保存上下文、整理知识、复现实验，
-并让下一次研究更容易开始。
-```
-
-我在项目中比较重视：
 
 - 清晰的项目结构
 - 可复现的实验流程
@@ -164,18 +138,6 @@ AI 科研工作流
 - 人在回路的确认机制
 - 长期可维护性
 - 低耦合、可扩展的系统设计
-
----
-
-## GitHub 数据
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ANIIAN91&show_icons=true&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ANIIAN91&layout=compact&hide_border=true)
-
-</div>
 
 ---
 
@@ -194,7 +156,7 @@ AI 科研工作流
 
 ## 联系我
 
-- GitHub：[@ANIIAN91](https://github.com/ANIIAN91))
+- GitHub：[@ANIIAN91](https://github.com/ANIIAN91)
 - 个人主页：https://www.aniian.com
 - 邮箱：`aniiian@qq.com`
 
