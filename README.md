@@ -1,19 +1,6 @@
-<!--
-使用前请替换以下占位符：
-1. YOUR_GITHUB_USERNAME：你的 GitHub 用户名
-2. https://your-homepage-url.com：你的个人主页
-3. https://your-blog-url.com：你的博客地址
-4. your-email@example.com：你的邮箱
-5. 如果某些项目还没有公开仓库，可以先保留为文字介绍，后续再补链接。
--->
-
 <div align="center">
 
 # 你好，我是 布衣 / 杨鑫亮 👋
-
-### 农业工程与信息技术 · 机器视觉 · 弱监督分割 · 本地 AI Agent
-
-我关注 **农业工程场景下的机器视觉问题**，也在构建面向科研流程的 **本地 AI Agent**，希望把实验数据、代码项目、研究笔记和论文材料组织成长期可复用的知识系统。
 
 </div>
 
@@ -23,13 +10,9 @@
 
 我是一名 **农业工程与信息技术方向研究生**，主要关注：
 
-- 农业场景中的机器视觉与视觉感知
-- 目标检测、实例分割与弱监督分割
 - 面向科研流程的本地 AI Agent
 - RAG、长期记忆、Obsidian 工作流与知识整理
 - 实验数据到论文材料的自动化组织
-
-我希望将 **机器视觉研究**、**实验数据管理**、**代码项目工程化** 和 **AI Agent 自动化** 连接起来，形成更稳定、更可复现、更容易积累的科研工作流。
 
 ---
 
@@ -37,8 +20,6 @@
 
 | 方向 | 具体内容 |
 |---|---|
-| 机器视觉 | 农业场景目标检测、实例分割、视觉感知 |
-| 弱监督分割 | BoxInst、框监督实例分割、粘连目标分割、邻接实例约束 |
 | AI Agent | 本地 Agent、代码项目整理、实验数据整理、文件项目 GitHub 化 |
 | 知识系统 | RAG、长期记忆、Obsidian、本地知识库、Markdown 资料沉淀 |
 | 科研自动化 | 实验记录整理、结果表格归纳、论文材料生成、研究流程复用 |
@@ -48,13 +29,6 @@
 ## 研究兴趣
 
 ```text
-农业机器视觉
-├── 目标检测
-├── 实例分割
-├── 弱监督学习
-├── 粘连目标分割
-└── 复杂农业场景视觉感知
-
 AI 科研工作流
 ├── 本地 AI Agent
 ├── RAG 与长期记忆
@@ -80,7 +54,7 @@ AI 科研工作流
 - 拥挤场景下的实例边界区分
 - 农业目标分割任务中的可解释改进
 
-状态：`研究进行中`
+状态：`进行中`
 
 ---
 
@@ -137,19 +111,13 @@ AI 科研工作流
 
 ## 技术栈
 
-### 机器视觉与深度学习
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
 ### AI Agent 与后端
 
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square)
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Milvus](https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&logo=milvus&logoColor=white)
 
 ### 工程工具与基础设施
 
@@ -203,9 +171,9 @@ AI 科研工作流
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ANIIAN91&show_icons=true&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ANIIAN91&layout=compact&hide_border=true)
 
 </div>
 
@@ -215,8 +183,6 @@ AI 科研工作流
 
 我会持续整理和记录：
 
-- 机器视觉
-- 弱监督分割
 - AI Agent
 - RAG 与长期记忆
 - Obsidian 工作流
@@ -224,26 +190,18 @@ AI 科研工作流
 - 本地 AI 基础设施
 - 代码项目工程化
 
-你可以在这里找到我的文章和笔记：
-
-- 个人主页：<https://your-homepage-url.com>
-- 技术博客：<https://your-blog-url.com>
-
 ---
 
 ## 联系我
 
-- GitHub：[@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-- 个人主页：<https://your-homepage-url.com>
-- 技术博客：<https://your-blog-url.com>
-- 邮箱：`your-email@example.com`
+- GitHub：[@ANIIAN91](https://github.com/ANIIAN91))
+- 个人主页：https://www.aniian.com
+- 邮箱：`aniiian@qq.com`
 
 ---
 
 <div align="center">
 
 ### 感谢访问。
-
-正在构建面向机器视觉、科研流程和长期知识积累的工具。
 
 </div>
